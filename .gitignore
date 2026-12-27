@@ -222,3 +222,4 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 /lesson_05/ui_first.py
+/lesson_06/gitflic_cookies.py
